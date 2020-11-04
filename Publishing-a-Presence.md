@@ -1,5 +1,4 @@
-# Publishing a Presence
-###### In order to publish a presence, you need to know [how to make one first](https://github.com/Steemcord/Presences/wiki/Creating-a-Presence).
+#### In order to publish a presence, you need to know [how to make one first](https://github.com/Steemcord/Presences/wiki/Creating-a-Presence).
 
 ## Guidelines
 In order to create a presence for a Steam game: (subject to change)
