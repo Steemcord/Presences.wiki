@@ -40,7 +40,7 @@ Steemcord/Presences
 - Pull Requests inactive for more than 2 weeks are considered stale and will be closed.
 - You must provide new, unaltered screenshots (taken by you) showing a side-by-side comparison of your profile and the game to prove that your presence works. You are allowed to stitch screenshots together for viewing pleasure. This applies for both creation and modification.
 
-### Presence Ownership
+### Presence Updating & Ownership
 - In order to update a presence, you must be the creator of the presence or have permission from the creator of the presence (via comment) in order for the pull request to be valid.
 - If you make modify at least a fifth of the code to a presence, you can add yourself as a contributor.
 - Do not make meaningless changes to a presence. You can fix typos, small bugs and small additions. Do not change images unless they are outdated.
