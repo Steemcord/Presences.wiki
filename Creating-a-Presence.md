@@ -66,7 +66,6 @@ const presence = new Presence({
 /**
  * You can put anything between this space, like string maps, functions and what not.
  * You can use the global `STEEMCORD_VERSION` to get the version of Steemcord that the presence is running on.
- * 
  */
 
 presence.on('richPresenceUpdate', async steamPresence => {
