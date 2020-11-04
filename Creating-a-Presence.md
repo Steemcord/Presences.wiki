@@ -1,5 +1,3 @@
-# Creating a Presence
-
 ## Prerequisites
 - [Node.JS](https://nodejs.org/)
 - [Git](https://git-scm.com/downloads)
