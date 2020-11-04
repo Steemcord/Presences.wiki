@@ -44,3 +44,9 @@ Steemcord/Presences
 - In order to update a presence, you must be the creator of the presence or have permission from the creator of the presence (via comment) in order for the pull request to be valid.
 - If you make modify at least a fifth of the code to a presence, you can add yourself as a contributor.
 - Do not make meaningless changes to a presence. You can fix typos, small bugs and small additions. Do not change images unless they are outdated.
+
+# Reviewers
+
+|||
+|-|-|
+| ![a](https://github.com/Snazzah.png?size=48) | [Snazzah](https://github.com/Snazzah) |
