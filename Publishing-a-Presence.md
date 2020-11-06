@@ -14,6 +14,7 @@ Same rules apply from the `Creating a Presence` wiki page, **except**:
 - `description` is required. You can copy straight from the app's Steam store page if you need to.
 - `icon` is **recommended**. If a user does not have the game and the presence does not have the icon, then the icon will be replaced with a generic game controller.
 - `version` must start with `1.0.0` and not be suffixed. (i.e. `-beta`)
+- `settings` titles must start with a capital letter.
 
 ### Script
 - **Always** declare a new instance of the `Presence` class before any other variable to avoid rare issues that may occur; this is not a requirement by design so it could be removed in the future.
@@ -21,6 +22,7 @@ Same rules apply from the `Creating a Presence` wiki page, **except**:
 - **Do not** set fields in the presence data object to `undefined` after it has been declared, use the delete keyword instead. (for e.g., `use delete data.startTimestamp` instead of `data.startTimestamp = undefined`)
 - Presence text must be in English. (subject to change)
 - **Presence text must not be unrelated to the game itself.**
+- When using templates in settings, you must always encase variables in percent signs and name the variable name lowercase with underscores (i.e. `%large_text%`)
 
 ## Pull Request
 ### Creation
