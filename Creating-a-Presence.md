@@ -44,6 +44,50 @@ The `metadata.json` file is the data for the presence. If there are any problems
   "description": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
   // optional[string] - The icon of the app, must be square, recommended to be a small file size.
   "icon": "https://example.com/icon.png",
+  // optional - The presence settings
+  //            `key` is a required string of alphanumeric characters, must be unique
+  //            `title` is a required string to identify your setting with
+  //            `type` is a required string, telling Steemcord what type of setting it is
+  //            `note` is an optional string that shows below the title
+  //            `default` is is dependent on what type you use, but is required
+  //            other optional keys are shown by type and are optional (except `values` in dropdown)
+  "settings": [
+    {
+      "key": "text_field",
+      "title": "Text Field",
+      "type": "text",
+      "default": "Default",
+
+      "placeholder": "Text..."
+    },
+    {
+      "key": "number_field",
+      "title": "Number Field",
+      "type": "number",
+      "default": 2,
+
+      "min": 0,
+      "max": 5
+    },
+    {
+      "key": "checkbox_field",
+      "title": "Checkbox Field",
+      "type": "checkbox",
+      "default": true
+    },
+    {
+      "key": "dropdown_field",
+      "title": "Dropdown Field",
+      "type": "dropdown",
+      // Note: this is the index of the selected option
+      "default": 0,
+
+      "values": [
+        "Option 1",
+        "Option 2"
+      ]
+    }
+  ],
   // optional[string] - The URL where Steemcord will look for the `index.ts` on.
   "script_url": "URL",
   // optional[string] - The URL where Steemcord will look for the `metadata.json` on.
@@ -64,6 +108,12 @@ const presence = new Presence({
 /**
  * You can put anything between this space, like string maps, functions and what not.
  * You can use the global `STEEMCORD_VERSION` to get the version of Steemcord that the presence is running on.
+ * 
+ * Do NOT call `presence.getMetadata()` or `presence.getSetting()` outside of events.
+ * If you want to setup variables, use these functions in a `ready` event.
+ * 
+ * If you want to update presences on setting changes, use the `settingUpdate` event.
+ * It will emit the key changed and the new value.
  */
 
 presence.on('richPresenceUpdate', async steamPresence => {
@@ -97,8 +147,8 @@ presence.on('richPresenceUpdate', async steamPresence => {
    * largeImageText: The tooltip text that shows when you hover over the large image.
    * smallImageKey: The small image's key to your application's art assets.
    * smallImageText: The tooltip text that shows when you hover over the small image.
-   * partyCount: The number that is shown as "(# of partySize)" to the left of the `details` text.
-   * partySize: The number that is shown as "(partyCount of #)" to the left of the `details` text.
+   * partySize: The number that is shown as "(# of partyMax)" to the left of the `state` text.
+   * partyMax: The number that is shown as "(partySizeof #)" to the left of the `state` text.
    */
   const presenceData: PresenceData = {
     largeImageKey: 'logo',
