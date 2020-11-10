@@ -1,16 +1,9 @@
 ## Prerequisites
-- [Node.JS](https://nodejs.org/)
 - [Git](https://git-scm.com/downloads)
-- [Yarn](https://yarnpkg.com/) ([install](https://yarnpkg.com/getting-started/install))
-- [Latest TypeScript compiler](https://www.typescriptlang.org/#download-links) installed
 - Basic knowledge of TypeScript
 
 ## Setup
 1. Install [Git](https://git-scm.com/downloads)
-2. Install [Node.JS](https://nodejs.org/)  
-I recommend using [nvm](https://github.com/nvm-sh/nvm/blob/master/README.md) (or [nvm-windows](https://github.com/coreybutler/nvm-windows)) and running `nvm install --lts && nvm alias default node`.
-3. Install [Yarn](https://yarnpkg.com/) and [TypeScript](https://www.typescriptlang.org/index.html#download-links)  
-`npm i -g typescript yarn`
 4. Go into a folder, open your terminal in that folder and type `git clone https://github.com/Steemcord/Presences`.
 5. Go into the `Presences` folder, create a folder (name it whatever) and `cd Presences/FolderName`.
 6. Create an `index.ts` file, and a `metadata.json` file
